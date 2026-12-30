@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 90" width="1200" height="90" role="img" aria-label="Acid-hastam — Night Voyage footer">
+  <defs>
+    <linearGradient id="hLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#060812" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#28305c"/>
+      <stop offset="50%" stop-color="#f0be67"/>
+      <stop offset="80%" stop-color="#5ce1e6"/>
+      <stop offset="100%" stop-color="#060812" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      @keyframes twA { 0%, 100% { opacity: 0.25; } 50% { opacity: 1; } }
+      @keyframes twB { 0%, 100% { opacity: 1; } 50% { opacity: 0.2; } }
+      .a { animation: twA 2.8s steps(2) infinite; }
+      .b { animation: twB 3.6s steps(2) infinite; }
+      .c { animation: twA 4.4s steps(3) infinite; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="90" fill="#060812"/>
+  <rect x="10" y="10" width="1180" height="70" fill="none" stroke="#1a1f3d" stroke-width="2" shape-rendering="crispEdges"/>
+
+  <g shape-rendering="crispEdges">
+    <rect x="10" y="10" width="16" height="2" fill="#f0be67"/>
+    <rect x="10" y="10" width="2" height="16" fill="#f0be67"/>
+    <rect x="1174" y="10" width="16" height="2" fill="#5ce1e6"/>
+    <rect x="1188" y="10" width="2" height="16" fill="#5ce1e6"/>
+    <rect x="10" y="78" width="16" height="2" fill="#5ce1e6"/>
+    <rect x="10" y="64" width="2" height="16" fill="#5ce1e6"/>
+    <rect x="1174" y="78" width="16" height="2" fill="#f0be67"/>
+    <rect x="1188" y="64" width="2" height="16" fill="#f0be67"/>
+
+    <rect x="90" y="30" width="1020" height="2" fill="url(#hLine)"/>
+    <rect x="596" y="28" width="8" height="6" fill="#f0be67" class="a"/>
+
+    <rect x="136" y="22" width="4" height="4" fill="#dfe6fa" class="a"/>
+    <rect x="242" y="58" width="4" height="4" fill="#5ce1e6" class="b"/>
+    <rect x="366" y="20" width="3" height="3" fill="#b38cd9" class="c"/>
+    <rect x="838" y="20" width="3" height="3" fill="#6fd6a7" class="a"/>
+    <rect x="964" y="56" width="4" height="4" fill="#b38cd9" class="b"/>
+    <rect x="1062" y="24" width="4" height="4" fill="#f0be67" class="c"/>
+  </g>
+
+  <text x="600" y="56" text-anchor="middle" fill="#91a0c9" font-family="'Terminess Nerd Font','Courier New',monospace" font-size="13" letter-spacing="2">
+    <tspan fill="#f0be67" class="a">★</tspan>
+    <tspan fill="#6f7ba8">  ·  </tspan>
+    <tspan fill="#91a0c9">made with pixels &amp; starlight</tspan>
+    <tspan fill="#6f7ba8">  ·  </tspan>
+    <tspan fill="#5ce1e6" class="b">✦</tspan>
+  </text>
+
+  <g transform="translate(560, 66)" shape-rendering="crispEdges">
+    <rect x="0" y="0" width="10" height="4" fill="#f0be67"/>
+    <rect x="14" y="0" width="10" height="4" fill="#ffd580"/>
+    <rect x="28" y="0" width="10" height="4" fill="#5ce1e6"/>
+    <rect x="42" y="0" width="10" height="4" fill="#6fd6a7"/>
+    <rect x="56" y="0" width="10" height="4" fill="#b38cd9"/>
+    <rect x="70" y="0" width="10" height="4" fill="#e06c75"/>
+  </g>
+</svg>

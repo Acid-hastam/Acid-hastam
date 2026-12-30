@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" role="img" aria-label="ACID (@Acid-hastam) — Pixels, Linux Suites, Rust and Python">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060812"/>
+      <stop offset="55%" stop-color="#0a0c1a"/>
+      <stop offset="100%" stop-color="#0f1226"/>
+    </linearGradient>
+    <radialGradient id="nebV" cx="16%" cy="34%" r="36%">
+      <stop offset="0%" stop-color="#b38cd9" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#060812" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nebC" cx="84%" cy="56%" r="34%">
+      <stop offset="0%" stop-color="#5ce1e6" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#060812" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="horizonArc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#060812" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#28305c"/>
+      <stop offset="52%" stop-color="#5ce1e6"/>
+      <stop offset="78%" stop-color="#f0be67"/>
+      <stop offset="100%" stop-color="#060812" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="inner">
+      <rect x="14" y="14" width="1172" height="212"/>
+    </clipPath>
+    <style>
+      @keyframes twA { 0%, 100% { opacity: 0.25; } 50% { opacity: 1; } }
+      @keyframes twB { 0%, 100% { opacity: 1; } 50% { opacity: 0.22; } }
+      @keyframes floatY { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+      @keyframes comet {
+        0%   { transform: translate(-80px, 24px); opacity: 0; }
+        10%  { opacity: 0.85; }
+        85%  { opacity: 0.85; }
+        100% { transform: translate(1240px, 44px); opacity: 0; }
+      }
+      .tA { animation: twA 2.8s steps(2) infinite; }
+      .tB { animation: twB 3.6s steps(2) infinite; }
+      .tC { animation: twA 4.4s steps(3) infinite; }
+      .sat { animation: floatY 5.2s ease-in-out infinite; }
+      .cm { animation: comet 10s linear infinite; }
+    </style>
+  </defs>
+
+  <!-- Deep-space Night Voyage background -->
+  <rect width="1200" height="240" fill="url(#bg)"/>
+  <rect width="1200" height="240" fill="url(#nebV)"/>
+  <rect width="1200" height="240" fill="url(#nebC)"/>
+
+  <!-- Clipped inner space scene -->
+  <g clip-path="url(#inner)" shape-rendering="crispEdges">
+    <!-- Subtle pixel planet horizon arc along bottom -->
+    <ellipse cx="780" cy="410" rx="760" ry="200" fill="#0f1226" stroke="#28305c" stroke-width="2"/>
+    <ellipse cx="780" cy="412" rx="760" ry="200" fill="none" stroke="url(#horizonArc)" stroke-width="2"/>
+    <ellipse cx="780" cy="430" rx="720" ry="190" fill="#141933" opacity="0.55"/>
+
+    <!-- Subtle twinkling pixel stars -->
+    <rect x="86" y="42" width="4" height="4" fill="#dfe6fa" class="tA"/>
+    <rect x="148" y="168" width="4" height="4" fill="#5ce1e6" class="tB"/>
+    <rect x="234" y="54" width="3" height="3" fill="#b38cd9" class="tC"/>
+    <rect x="312" y="182" width="3" height="3" fill="#91a0c9" class="tA"/>
+    <rect x="392" y="34" width="4" height="4" fill="#f0be67" class="tB"/>
+    <rect x="398" y="124" width="3" height="3" fill="#dfe6fa" class="tC"/>
+    <rect x="742" y="38" width="3" height="3" fill="#6fd6a7" class="tA"/>
+    <rect x="820" y="66" width="4" height="4" fill="#5ce1e6" class="tB"/>
+    <rect x="896" y="34" width="3" height="3" fill="#f0be67" class="tC"/>
+    <rect x="962" y="162" width="4" height="4" fill="#b38cd9" class="tA"/>
+    <rect x="1084" y="46" width="4" height="4" fill="#dfe6fa" class="tB"/>
+    <rect x="1126" y="152" width="3" height="3" fill="#5ce1e6" class="tC"/>
+
+    <!-- Subtle shooting pixel comet -->
+    <g class="cm">
+      <rect x="0" y="0" width="42" height="2" fill="#5ce1e6" opacity="0.35"/>
+      <rect x="34" y="0" width="12" height="2" fill="#ffd580" opacity="0.85"/>
+      <rect x="44" y="-1" width="4" height="4" fill="#dfe6fa"/>
+    </g>
+
+    <!-- Left mini pixel ringed Saturn -->
+    <g transform="translate(154, 118)" class="sat">
+      <rect x="-46" y="2" width="92" height="4" fill="#f0be67" opacity="0.75"/>
+      <rect x="-20" y="-24" width="40" height="8" fill="#b38cd9"/>
+      <rect x="-28" y="-16" width="56" height="12" fill="#6b4aa3"/>
+      <rect x="-28" y="-4" width="56" height="12" fill="#463175"/>
+      <rect x="-20" y="8" width="40" height="8" fill="#28305c"/>
+      <rect x="-12" y="-20" width="12" height="4" fill="#dfe6fa" opacity="0.4"/>
+      <rect x="-32" y="6" width="64" height="3" fill="#5ce1e6" opacity="0.85"/>
+      <rect x="42" y="-18" width="8" height="8" fill="#91a0c9"/>
+      <rect x="44" y="-16" width="3" height="3" fill="#dfe6fa"/>
+    </g>
+
+    <!-- Right mini pixel Space-Bot cat emblem -->
+    <g transform="translate(1018, 92)" class="sat">
+      <rect x="0" y="0" width="10" height="10" fill="#f0be67"/>
+      <rect x="36" y="0" width="10" height="10" fill="#f0be67"/>
+      <rect x="-4" y="10" width="54" height="32" fill="#141933" stroke="#f0be67" stroke-width="2"/>
+      <rect x="2" y="16" width="42" height="20" fill="#060812"/>
+      <rect x="10" y="22" width="6" height="8" fill="#5ce1e6"/>
+      <rect x="30" y="22" width="6" height="8" fill="#5ce1e6"/>
+      <rect x="20" y="30" width="6" height="3" fill="#ffd580"/>
+      <rect x="4" y="42" width="10" height="6" fill="#28305c"/>
+      <rect x="32" y="42" width="10" height="6" fill="#28305c"/>
+    </g>
+  </g>
+
+  <!-- Crisp 0px outer frame & corner bolts -->
+  <rect x="10" y="10" width="1180" height="220" fill="none" stroke="#28305c" stroke-width="2" shape-rendering="crispEdges"/>
+  <rect x="14" y="14" width="1172" height="212" fill="none" stroke="#1a1f3d" stroke-width="1" shape-rendering="crispEdges"/>
+  <g shape-rendering="crispEdges">
+    <rect x="10" y="10" width="22" height="3" fill="#f0be67"/>
+    <rect x="10" y="10" width="3" height="22" fill="#f0be67"/>
+    <rect x="1168" y="10" width="22" height="3" fill="#5ce1e6"/>
+    <rect x="1187" y="10" width="3" height="22" fill="#5ce1e6"/>
+    <rect x="10" y="227" width="22" height="3" fill="#5ce1e6"/>
+    <rect x="10" y="208" width="3" height="22" fill="#5ce1e6"/>
+    <rect x="1168" y="227" width="22" height="3" fill="#f0be67"/>
+    <rect x="1187" y="208" width="3" height="22" fill="#f0be67"/>
+  </g>
+
+  <!-- Main identity block -->
+  <text x="604" y="114" text-anchor="middle" fill="#060812" font-family="'Terminess Nerd Font','Courier New',monospace" font-size="68" font-weight="700" letter-spacing="10">ACID</text>
+  <text x="600" y="110" text-anchor="middle" fill="#f0be67" font-family="'Terminess Nerd Font','Courier New',monospace" font-size="68" font-weight="700" letter-spacing="10">ACID</text>
+
+  <!-- Handle chip -->
+  <g transform="translate(600, 128)" shape-rendering="crispEdges">
+    <rect x="-82" y="0" width="164" height="24" fill="#141933" stroke="#28305c" stroke-width="2"/>
+    <rect x="-82" y="21" width="164" height="3" fill="#5ce1e6"/>
+    <text x="0" y="16" text-anchor="middle" fill="#5ce1e6" font-family="'Terminess Nerd Font','Courier New',monospace" font-size="13" font-weight="700" letter-spacing="1">@Acid-hastam</text>
+  </g>
+
+  <!-- Subtitle -->
+  <text x="600" y="182" text-anchor="middle" fill="#dfe6fa" font-family="'Terminess Nerd Font','Courier New',monospace" font-size="15" letter-spacing="2">Pixels  ·  Linux Suites  ·  Rust &amp; Python</text>
+
+  <!-- Compact Night Voyage palette strip -->
+  <g transform="translate(534, 194)" shape-rendering="crispEdges">
+    <rect x="0" y="0" width="18" height="6" fill="#f0be67"/>
+    <rect x="22" y="0" width="18" height="6" fill="#ffd580"/>
+    <rect x="44" y="0" width="18" height="6" fill="#5ce1e6"/>
+    <rect x="66" y="0" width="18" height="6" fill="#6fd6a7"/>
+    <rect x="88" y="0" width="18" height="6" fill="#b38cd9"/>
+    <rect x="110" y="0" width="18" height="6" fill="#e06c75"/>
+  </g>
+</svg>
