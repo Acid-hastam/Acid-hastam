@@ -25,7 +25,7 @@ Outside Linux ricing, I build **Rust &amp; Python utilities** for hardware displ
 
 > **[`orbital-drift`](https://github.com/Acid-hastam/orbital-drift)** is a complete deep-space desktop suite for Omarchy &amp; Hyprland (`Night Voyage` palette, strict `0px` corners): **24 Quickshell plugins**, **4×49 switchable pixel icon packs**, a custom binary XCursor theme, dual Shamsi calendar &amp; reminder cat, and cohesive app themes across Firefox, Chromium, Alacritty, lf v3, mpv, Spotify, Steam, Discord, Telegram, TeamSpeak 3, OBS &amp; GTK.
 
-- **Lightweight base theme** (official Omarchy spec, 13 space wallpapers):
+- **Lightweight base theme** (official Omarchy spec, 3 NASA/STScI/JPL space wallpapers):
   ```bash
   omarchy theme install https://github.com/Acid-hastam/omarchy-orbital-drift-theme
   ```
@@ -40,7 +40,7 @@ Outside Linux ricing, I build **Rust &amp; Python utilities** for hardware displ
 | Project | Stack | What it does |
 | :--- | :---: | :--- |
 | [**`orbital-drift`**](https://github.com/Acid-hastam/orbital-drift) | `QML` · `MIT` | Flagship Night Voyage desktop suite for Omarchy &amp; Hyprland — 24 Quickshell plugins, 4×49 icons, Shamsi calendar, cursor &amp; themed apps |
-| [**`omarchy-orbital-drift-theme`**](https://github.com/Acid-hastam/omarchy-orbital-drift-theme) | `TOML` · `MIT` | Official-spec lightweight Omarchy base theme (`omarchy theme install` ready, 13 `≥ 1920×1080` space wallpapers) |
+| [**`omarchy-orbital-drift-theme`**](https://github.com/Acid-hastam/omarchy-orbital-drift-theme) | `TOML` · `MIT` | Official-spec lightweight Omarchy base theme (`omarchy theme install` ready, 3 verified NASA/STScI/JPL 1920×1080 space wallpapers) |
 | [**`Behbahans_night`**](https://github.com/Acid-hastam/Behbahans_night) | `CSS` · `MIT` | Cozy late-night dark theme suite with deep obsidian navy surfaces and glowing cyan accents |
 | [**`obsidian-behbahans-night`**](https://github.com/Acid-hastam/obsidian-behbahans-night) | `CSS` · `MIT` | Behbahans Night port for Obsidian with deep obsidian navy backgrounds and sky-blue accents |
 
